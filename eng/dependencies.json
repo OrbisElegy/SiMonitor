@@ -3,12 +3,12 @@
   "toolchain": {
     "dotnet_sdk": {
       "development_policy": "apt-managed stable .NET 10 SDK",
-      "global_json_floor": "10.0.115",
+      "global_json_floor": "10.0.116",
       "roll_forward": "latestFeature",
       "allow_prerelease": false,
-      "last_verified_sdk": "10.0.115",
-      "last_verified_runtime": "10.0.15",
-      "source": "Ubuntu 24.04 dotnet-sdk-10.0 package",
+      "last_verified_sdk": "10.0.116",
+      "last_verified_runtime": "10.0.16",
+      "source": "Microsoft .NET SDK distribution",
       "release_rule": "ReleaseBaseline records the resolved SDK and binary hashes"
     }
   },

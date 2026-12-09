@@ -5,7 +5,7 @@
     <TargetFramework>net10.0</TargetFramework>
     <IsPackable>false</IsPackable>
     <!-- Single source for UI, assembly and distribution versions. -->
-    <Version>1.0.1</Version>
+    <Version>1.0.2-rc.1</Version>
     <ApplicationIcon>Assets/app-icon.ico</ApplicationIcon>
     <SkiaSharpVersion>4.158.0</SkiaSharpVersion>
     <HarfBuzzSharpVersion>15.0.0</HarfBuzzSharpVersion>
